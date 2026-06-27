@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.net.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" styleClass="mainFxmlClass" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ec.edu.espoch.calculadoramvc.MVCCalculadoraController">
+    <stylesheets>
+        <URL value="@/styles/mvccalculadora.css"/>
+    </stylesheets>
+    
+    <VBox alignment="CENTER"
+          spacing="20"
+          AnchorPane.topAnchor="40"
+          AnchorPane.leftAnchor="120"
+          AnchorPane.rightAnchor="120"
+          styleClass="contenedor">
+
+
+        <Label text="CALCULADORA"
+               styleClass="titulo"/>
+
+
+        <Label text="Número 1"
+               styleClass="label"/>
+
+
+        <TextField fx:id="txtNumero1"
+                   promptText="Ingrese primer número"
+                   styleClass="campo"/>
+
+
+
+        <Label text="Número 2"
+               styleClass="label"/>
+
+
+        <TextField fx:id="txtNumero2"
+                   promptText="Ingrese segundo número"
+                   styleClass="campo"/>
+
+
+
+        <HBox alignment="CENTER"
+              spacing="15">
+
+
+            <Button text="SUMAR"
+                    fx:id="btnSumar"
+                    onAction="Sumar"
+                    styleClass="btn sumar"/>
+
+
+            <Button text="RESTAR"
+                    fx:id="btnRestar"
+                    onAction="Restar"
+                    styleClass="btn restar"/>
+
+
+            <Button text="MULTIPLICAR"
+                    fx:id="btnMultiplicar"
+                    onAction="Multiplicar"
+                    styleClass="btn multiplicar"/>
+
+
+            <Button text="DIVIDIR"
+                    fx:id="btnDividir"
+                    onAction="Dividir"
+                    styleClass="btn dividir"/>
+
+
+        </HBox>
+
+
+        <Label text="Resultado"
+               styleClass="label"/>
+
+
+        <Label fx:id="lblResultado"
+               text="0"
+               styleClass="resultado"/>
+
+
+    </VBox>
+
+    
+</AnchorPane>

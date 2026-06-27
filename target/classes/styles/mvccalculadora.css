@@ -1,0 +1,161 @@
+.root{
+
+    -fx-background-color:
+    linear-gradient(
+        to bottom,
+        #74b9ff,
+        #dfefff
+    );
+}
+
+
+/* Tarjeta principal */
+
+.contenedor{
+
+    -fx-background-color:white;
+
+    -fx-padding:40;
+
+    -fx-background-radius:25;
+
+    -fx-border-radius:25;
+
+    -fx-effect:
+    dropshadow(
+        gaussian,
+        rgba(0,0,0,0.25),
+        15,
+        0,
+        0,
+        5
+    );
+
+}
+
+
+
+/* TITULO */
+
+.titulo{
+
+    -fx-font-size:26px;
+
+    -fx-font-weight:bold;
+
+    -fx-text-fill:#34495e;
+
+}
+
+
+
+/* etiquetas */
+
+.label{
+
+    -fx-font-size:16px;
+
+    -fx-text-fill:#555;
+
+}
+
+
+
+/* entradas */
+
+.campo{
+
+    -fx-pref-width:320px;
+
+    -fx-pref-height:45px;
+
+    -fx-font-size:15px;
+
+    -fx-background-radius:15;
+
+    -fx-border-radius:15;
+
+    -fx-border-color:#cccccc;
+
+}
+
+
+.campo:focused{
+
+    -fx-border-color:#3498db;
+
+    -fx-border-width:2;
+
+}
+
+
+
+/* botones */
+
+.btn{
+
+    -fx-pref-width:100px;
+
+    -fx-pref-height:40px;
+
+    -fx-text-fill:white;
+
+    -fx-font-weight:bold;
+
+    -fx-background-radius:15;
+
+    -fx-cursor:hand;
+
+}
+
+
+.btn:hover{
+
+    -fx-opacity:0.8;
+
+}
+
+
+
+/* colores acciones */
+
+
+.sumar{
+
+    -fx-background-color:#27ae60;
+
+}
+
+
+.restar{
+
+    -fx-background-color:#e74c3c;
+
+}
+
+
+.multiplicar{
+
+    -fx-background-color:#f39c12;
+
+}
+
+
+.dividir{
+
+    -fx-background-color:#3498db;
+
+}
+
+
+
+
+.resultado{
+
+    -fx-font-size:32px;
+
+    -fx-font-weight:bold;
+
+    -fx-text-fill:#27ae60;
+
+}
